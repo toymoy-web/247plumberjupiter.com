@@ -24,7 +24,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="font" crossorigin="" href="/fonts/manrope-latin-var.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/fonts/inter-latin-var.woff2" rel="preload" type="font/woff2"/>
 <link as="image" fetchpriority="high" href="/img/site/backflow-testing-jupiter-fl.webp" rel="preload"/>
@@ -34,6 +34,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://247plumberjupiter.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://247plumberjupiter.com/services/"},{"@type":"ListItem","position":3,"name":"Backflow Testing & Prevention","item":"https://247plumberjupiter.com/backflow-testing/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://247plumberjupiter.com/backflow-testing/#service","name":"Backflow Testing and Prevention in Jupiter, FL","serviceType":"Backflow testing and prevention","url":"https://247plumberjupiter.com/backflow-testing/","description":"Annual testing, repair, and installation of backflow preventers on irrigation, fire, and commercial lines, reported the way the Town of Jupiter expects.","areaServed":[{"@type":"City","name":"Jupiter, FL"},{"@type":"City","name":"Tequesta, FL"},{"@type":"City","name":"Juno Beach, FL"},{"@type":"City","name":"Palm Beach Gardens, FL"},{"@type":"City","name":"Jupiter Farms, FL"},{"@type":"City","name":"Hobe Sound, FL"},{"@type":"City","name":"North Palm Beach, FL"}],"telephone":"+15614488545","provider":{"@id":"https://247plumberjupiter.com/#business"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://247plumberjupiter.com/backflow-testing/#faq","mainEntity":[{"@type":"Question","name":"Who can test a backflow device in Jupiter?","acceptedAnswer":{"@type":"Answer","text":"A Certified Backflow Prevention Technician. The Town also notes that only plumbing contractors may install devices."}},{"@type":"Question","name":"How do I report the test to the Town?","acceptedAnswer":{"@type":"Answer","text":"The tester uploads the result directly to the Town's database."}},{"@type":"Question","name":"Do I need a backflow device on my irrigation system?","acceptedAnswer":{"@type":"Answer","text":"Irrigation connections commonly require one. The Town's standards list which connections do."}},{"@type":"Question","name":"What if I cannot test by the deadline?","acceptedAnswer":{"@type":"Answer","text":"Contact the Town's backflow program before the deadline to coordinate more time."}},{"@type":"Question","name":"Is a failed backflow test an emergency?","acceptedAnswer":{"@type":"Answer","text":"Not usually, but it is time-sensitive. The 24/7 line can schedule the repair."}},{"@type":"Question","name":"What does a backflow preventer cost to replace?","acceptedAnswer":{"@type":"Answer","text":"It depends on size and type. Ask for the price for your device before any work."}}]}</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="native-body-dispatch-spacing">
+main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -66,11 +79,11 @@
 <li><a href="/contact/">Contact</a></li>
 <li><a class="nav-cta" href="tel:+15614488545">Call Now</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" type="button"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" type="button" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div></nav>
 </header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" type="button">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" type="button" data-close-fit="true">✕</button>
 <ul role="list">
 <li><a href="/">Home</a></li>
 <li class="drawer-label">Top Services</li>
@@ -95,7 +108,8 @@
 <div class="pagehead has-hero"><img alt="Backflow preventer being tested with a gauge kit" class="hero-bg" decoding="async" fetchpriority="high" height="675" src="/img/site/backflow-testing-jupiter-fl.webp" width="1200"/><div class="container pagehead-inner">
 <div>
 <nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / Backflow Testing &amp; Prevention</nav>
-<h1>Backflow Testing and Prevention in Jupiter, FL</h1>
+<h1>Backflow Testing and Prevention in Jupiter, FL</h1><div class="service-hero-early-call"><a href="tel:+15614488545">Call (561) 448-8545</a></div>
+<p class="service-hero-intake">When you call, tell us whether you need a scheduled test, a follow-up after a failed test, or repair.</p>
 <p>Annual testing, repair, and installation of backflow preventers on irrigation, fire, and commercial lines, reported the way the Town of Jupiter expects.</p>
 <ul class="chips" role="list"><li class="chip">Annual testing</li><li class="chip">Device repair and replacement</li><li class="chip">Irrigation and commercial</li><li class="chip">24/7 phone line</li></ul>
 </div>
@@ -104,9 +118,16 @@
 <section class="sec"><div class="container twocol">
 <div class="main-col">
 <div class="blk"><div class="kick">Start Here</div><h2 class="h2-sm">I Got a Notice That My Backflow Device Is Due</h2><div class="prose"><p>The Town of Jupiter sends a notice when a backflow prevention device is due for testing. The notice often comes as a surprise to homeowners with an irrigation system, because the device sits out of sight beside the house or near the meter.</p><p>The fix is simple. Schedule a certified tester, have the device checked, and make sure the result reaches the Town. This page explains what is involved.</p></div></div>
+
+<div class="midcta" data-body-dispatch-native="true"><div><h2>Test Due Soon?</h2><p>Call the 24/7 line and give your address and device type.</p></div><a class="btn dark" href="tel:+15614488545">☎ Call Now</a></div>
+<section class="leadsmart-intake" id="leadsmart-intake-c2" aria-labelledby="leadsmart-intake-c2-title">
+<h2 id="leadsmart-intake-c2-title">Commercial backflow testing and repair</h2>
+<p>Say if the business received a test notice, needs a failed assembly repaired or has a newly installed device ready for inspection. Share the location, assembly type if known and the listed deadline. Testing, repair and local submission or inspection can have separate requirements.</p>
+<p>Zurn and FEBCO are examples of backflow assembly brands. Share the name if known and whether this is periodic testing, a failed test or a repair call. The label does not establish the testing or filing requirements.</p>
+</section>
 <div class="blk"><div class="kick">Overview</div><h2 class="h2-sm">What Backflow Prevention Is</h2><div class="prose"><p>Backflow is water flowing in the wrong direction, from a private system back into the public supply. Irrigation lines, fire sprinklers, boilers, and commercial equipment can contain fertilizer, chemicals, or stagnant water that must never reach the drinking water.</p><p>A backflow preventer is a valve assembly that stops that reverse flow. It has internal springs and seals that wear, which is why the device is tested on a schedule and repaired when it fails.</p></div></div>
 <div class="blk"><div class="kick">Devices</div><h2 class="h2-sm">Common Backflow Devices and Where They Appear</h2><p class="table-intro">The device type depends on the hazard it protects against.</p><div class="table-wrap"><table><thead><tr><th scope="col">Device</th><th scope="col">Typical use</th><th scope="col">Hazard level</th></tr></thead><tbody><tr><td>Pressure vacuum breaker (PVB)</td><td>Residential irrigation</td><td>Lower</td></tr><tr><td>Double check valve assembly (DCVA)</td><td>Fire lines and low-hazard commercial</td><td>Medium</td></tr><tr><td>Reduced pressure zone assembly (RPZ)</td><td>Boilers, chemical, and high-hazard commercial</td><td>High</td></tr><tr><td>Hose bibb vacuum breaker</td><td>Outdoor spigots</td><td>Lower</td></tr></tbody></table></div></div>
-<div class="midcta"><div><h2>Test Due Soon?</h2><p>Call the 24/7 line and give your address and device type.</p></div><a class="btn dark" href="tel:+15614488545">☎ Call Now</a></div>
+
 <div class="blk"><div class="kick">Safety</div><h2 class="h2-sm">What to Do If You Suspect Contaminated Water</h2><div class="prep prep-in"><div class="prep-card"><h3>Do not drink it</h3><p>If water looks, smells, or tastes wrong after a device failure, stop drinking and cooking with it.</p></div><div class="prep-card"><h3>Close irrigation</h3><p>Shut off the irrigation system and any connected equipment until the device is tested.</p></div><div class="prep-card"><h3>Avoid cross-connections</h3><p>Never leave a hose submerged in a pool, bucket, or chemical container.</p></div><div class="prep-card"><h3>Call for a test</h3><p>A certified tester can check the device and report the result to the Town.</p></div></div></div>
 <div class="blk"><div class="kick">Jupiter Rules</div><h2 class="h2-sm">How the Town of Jupiter Handles Backflow</h2><div class="prose"><p>The Town's Utilities Department explains that only plumbing contractors may install backflow prevention devices, and that testing must be done by a Certified Backflow Prevention Technician. The tester uploads the results directly to the Town's database, so there is no paper to mail.</p><p>Not every property needs a device. The Town's design standards set out which connections require one, and irrigation connections and many commercial properties commonly do.</p><p>If you need extra time after a notice, the Town asks that you contact its backflow program to coordinate. Waiting past the due date without contact is the common mistake.</p></div></div>
 <div class="blk"><div class="kick">Process</div><h2 class="h2-sm">How a Test Visit Works</h2><div class="steps steps-in"><div class="step"><div class="n">1</div><h3>Locate</h3><p>The device is found and its size, type, and serial number are noted.</p></div><div class="step"><div class="n">2</div><h3>Test</h3><p>A calibrated test kit measures check valves and relief valve operation.</p></div><div class="step"><div class="n">3</div><h3>Repair if needed</h3><p>Failed seals or springs are replaced and the device is retested.</p></div><div class="step"><div class="n">4</div><h3>Report</h3><p>The result is uploaded to the Town's database.</p></div><div class="step"><div class="n">5</div><h3>Record</h3><p>You get a copy of the result for your files.</p></div></div></div>

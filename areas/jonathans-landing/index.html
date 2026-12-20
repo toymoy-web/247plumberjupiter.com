@@ -24,7 +24,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="font" crossorigin="" href="/fonts/manrope-latin-var.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/fonts/inter-latin-var.woff2" rel="preload" type="font/woff2"/>
 <link href="/css/main.css" rel="stylesheet"/>
@@ -213,6 +213,10 @@
   }
 }
 </script>
+<style id="native-body-dispatch-spacing">
+main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -245,11 +249,11 @@
 <li><a href="/contact/">Contact</a></li>
 <li><a class="nav-cta" href="tel:+15614488545">Call Now</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" type="button"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" type="button" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div></nav>
 </header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" type="button">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" type="button" data-close-fit="true">✕</button>
 <ul role="list">
 <li><a href="/">Home</a></li>
 <li class="drawer-label">Top Services</li>
@@ -283,11 +287,12 @@
 <section class="sec"><div class="container twocol">
 <div class="main-col">
 <div class="blk"><div class="kick">The Area</div><h2 class="h2-sm">Where Jonathan's Landing Sits</h2><div class="prose"><p>Alternate A1A forms one edge and the Intracoastal Waterway the other, just south of Indiantown Road in ZIP 33477. The grounds cover roughly 600 acres, part of it lakes and waterways, and there are three gated entrances.</p><p>The community is divided into 27 villages. Real estate sources count 18 single-family villages, five condominium villages and four townhome villages, with homes built between 1979 and 2007 and a golf club on site.</p></div></div>
+<div class="midcta" data-body-dispatch-native="true"><div><h2>Need a Plumber in Jonathan's Landing?</h2><p>Give your village, street and gate details when you call.</p></div><a class="btn dark" href="tel:+15614488545">☎ Call Now</a></div>
 <div class="blk"><div class="kick">At a Glance</div><h2 class="h2-sm">Jonathan's Landing Facts</h2><dl class="facts"><div class="fact-row"><dt>Location</dt><dd>Between Alternate A1A and the Intracoastal Waterway, just south of Indiantown Road, ZIP 33477</dd></div><div class="fact-row"><dt>Size</dt><dd>About 600 acres and 27 villages, more than 1,000 homes</dd></div><div class="fact-row"><dt>Housing</dt><dd>Single-family villages, condominium villages and townhome villages</dd></div><div class="fact-row"><dt>Built</dt><dd>Homes dated between 1979 and 2007 by one real estate source</dd></div><div class="fact-row"><dt>Access</dt><dd>Gated, with three entrances</dd></div><div class="fact-row"><dt>Sources</dt><dd><a href="https://www.nvrealtygroup.com/fl/jupiter/jonathans-landing.php" rel="noopener">NV Realty, Jonathan's Landing</a>, <a href="https://www.waterfront-properties.com/jupiterjonathanslanding.php" rel="noopener">Waterfront Properties</a></dd></div></dl></div>
 <div class="blk"><div class="kick">Gated Access</div><h2 class="h2-sm">Getting a Plumber Through the Gate</h2><div class="prose"><p>In a gated community a plumber cannot just drive in. Tell the gate that a service visit is expected, or put the visitor on your list ahead of time, and give the plumber the village name and street.</p><p>Some villages are condominium or townhome groups with their own managers, so ask whether the association needs notice for work. Having the answer ready keeps a visit from stalling at the entrance.</p></div></div>
 <div class="blk"><div class="kick">Villages</div><h2 class="h2-sm">Different Villages, Different Build Years</h2><div class="prose"><p>Because homes here were built over almost three decades, villages differ in age. Sources do not tell us which village has which plumbing, so we do not assume anything. Knowing your village and when it was built gives a technician a place to start.</p><p>Waterfront and golf-course lots also mean outdoor plumbing, such as irrigation, hose bibs and sometimes a dock water line. Those lines have their own shutoffs, worth finding before a leak.</p></div></div>
 <div class="blk"><div class="kick">Triage</div><h2 class="h2-sm">Common Calls and First Moves</h2><p class="table-intro">General guidance for any home. A technician confirms the cause.</p><div class="table-wrap"><table><thead><tr><th scope="col">What you notice</th><th scope="col">Possible cause</th><th scope="col">First move</th></tr></thead><tbody><tr><td>Wet spot near the garage wall</td><td>A leak in a supply or water heater line</td><td>Close the main valve and call for leak detection.</td></tr><tr><td>Slow drains in several fixtures</td><td>A blockage in the main drain</td><td>Stop using water and call for drain cleaning.</td></tr><tr><td>Irrigation zone runs and the lawn stays dry</td><td>A broken line or head</td><td>Turn off that zone and call.</td></tr><tr><td>Running toilet</td><td>A worn flapper or fill valve</td><td>Close the stop valve and call.</td></tr><tr><td>Lukewarm water</td><td>A failing heater element</td><td>Check the breaker, then call.</td></tr></tbody></table></div></div>
-<div class="midcta"><div><h2>Need a Plumber in Jonathan's Landing?</h2><p>Give your village, street and gate details when you call.</p></div><a class="btn dark" href="tel:+15614488545">☎ Call Now</a></div>
+
 <div class="blk"><div class="kick">Services</div><h2 class="h2-sm">Services Jonathan's Landing Callers Ask About</h2><div class="prose"><p>Residents most often ask about <a href="/leak-detection/">leak tracing</a>, <a href="/drain-cleaning/">drain cleaning</a>, <a href="/water-heater-repair/">water heater repair</a>, <a href="/tankless-water-heater-service/">tankless unit service</a> and <a href="/water-line-repair/">service line replacement</a>. Each page lists what to have ready.</p><p>Jonathan's Landing is part of <a href="/">Jupiter, FL</a>, and <a href="/areas/tequesta/">Tequesta</a> to the north has its own village utility and page.</p></div></div>
 <div class="blk"><div class="kick">Map</div><h2 class="h2-sm">Jonathan's Landing on the Map</h2><p class="map-note">Jonathan's Landing on the Intracoastal, south of Indiantown Road.</p><div class="map-wrap"><iframe allowfullscreen="" aria-label="Map of Jonathan's Landing, Jupiter, FL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Jonathan%27s%20Landing%2C%20Jupiter%2C%20FL%2033477&amp;output=embed&amp;z=14" title="Map of Jonathan's Landing, Jupiter, FL"></iframe></div></div>
 <div class="blk"><div class="kick">FAQs</div><h2 class="h2-sm">Jonathan's Landing Questions From Jupiter</h2>

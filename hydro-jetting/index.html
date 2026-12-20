@@ -24,7 +24,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link as="font" crossorigin="" href="/fonts/manrope-latin-var.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/fonts/inter-latin-var.woff2" rel="preload" type="font/woff2"/>
 <link as="image" fetchpriority="high" href="/img/site/hydro-jetting-jupiter-fl.webp" rel="preload"/>
@@ -34,6 +34,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://247plumberjupiter.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://247plumberjupiter.com/services/"},{"@type":"ListItem","position":3,"name":"Hydro Jetting","item":"https://247plumberjupiter.com/hydro-jetting/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://247plumberjupiter.com/hydro-jetting/#service","name":"Hydro Jetting in Jupiter, FL","serviceType":"Hydro jetting","url":"https://247plumberjupiter.com/hydro-jetting/","description":"A high-pressure water jet scours grease, scale, and roots from the full width of a drain line, after a camera shows the pipe can take it.","areaServed":[{"@type":"City","name":"Jupiter, FL"},{"@type":"City","name":"Tequesta, FL"},{"@type":"City","name":"Juno Beach, FL"},{"@type":"City","name":"Palm Beach Gardens, FL"},{"@type":"City","name":"Jupiter Farms, FL"},{"@type":"City","name":"Hobe Sound, FL"},{"@type":"City","name":"North Palm Beach, FL"}],"telephone":"+15614488545","provider":{"@id":"https://247plumberjupiter.com/#business"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://247plumberjupiter.com/hydro-jetting/#faq","mainEntity":[{"@type":"Question","name":"Can hydro jetting damage my pipes?","acceptedAnswer":{"@type":"Answer","text":"On sound pipes it is safe. On cracked or collapsed pipe it can make things worse, which is why a camera check comes first."}},{"@type":"Question","name":"How often should a line be jetted?","acceptedAnswer":{"@type":"Answer","text":"It depends on the cause. Grease-heavy kitchens may need it every few months, and a residential main line may need it only when problems return."}},{"@type":"Question","name":"Is hydro jetting better than snaking?","acceptedAnswer":{"@type":"Answer","text":"It cleans more thoroughly because it scours the full width of the pipe. A cable is fine for a simple, one-time clog."}},{"@type":"Question","name":"Will jetting fix tree roots?","acceptedAnswer":{"@type":"Answer","text":"It clears soft roots from the line. The root entry point at a joint still needs repair or lining."}},{"@type":"Question","name":"Can I get jetting at night for a backup?","acceptedAnswer":{"@type":"Answer","text":"The 24/7 line takes calls at any hour, and an urgent main-line backup is triaged first."}},{"@type":"Question","name":"Does jetting work on a septic system?","acceptedAnswer":{"@type":"Answer","text":"It clears the line leading to the tank but does not empty a full tank. A pump-out may be needed."}}]}</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="native-body-dispatch-spacing">
+main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}.service-hero-early-call{display:none}.service-hero-early-call.show-wide{display:block;margin:.65rem 0}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.55rem .88rem;border-radius:.55rem;background:#f7faff;color:#1b2b3b!important;border:1px solid #9bb5c8;font-weight:750;text-decoration:none}.service-hero-early-call a:focus-visible{outline:2px solid #ffb65c;outline-offset:2px}@media(max-width:700px){.service-hero-early-call{display:block;margin:.6rem 0 .85rem}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -66,11 +79,11 @@
 <li><a href="/contact/">Contact</a></li>
 <li><a class="nav-cta" href="tel:+15614488545">Call Now</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" type="button"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" type="button" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div></nav>
 </header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" type="button">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" type="button" data-close-fit="true">✕</button>
 <ul role="list">
 <li><a href="/">Home</a></li>
 <li class="drawer-label">Top Services</li>
@@ -95,7 +108,8 @@
 <div class="pagehead has-hero"><img alt="Hydro jetting hose entering a sewer cleanout" class="hero-bg" decoding="async" fetchpriority="high" height="675" src="/img/site/hydro-jetting-jupiter-fl.webp" width="1200"/><div class="container pagehead-inner">
 <div>
 <nav aria-label="Breadcrumb" class="crumb"><a href="/">Home</a> / <a href="/services/">Services</a> / Hydro Jetting</nav>
-<h1>Hydro Jetting in Jupiter, FL</h1>
+<h1>Hydro Jetting in Jupiter, FL</h1><div class="service-hero-early-call"><a href="tel:+15614488545">Call (561) 448-8545</a></div>
+<p class="service-hero-intake">When you call, tell us which drains keep backing up and what has already been tried.</p>
 <p>A high-pressure water jet scours grease, scale, and roots from the full width of a drain line, after a camera shows the pipe can take it.</p>
 <ul class="chips" role="list"><li class="chip">Camera check first</li><li class="chip">Grease and scale removal</li><li class="chip">Main-line and branch lines</li><li class="chip">24/7 phone line</li></ul>
 </div>
@@ -104,13 +118,19 @@
 <section class="sec"><div class="container twocol">
 <div class="main-col">
 <div class="blk"><div class="kick">Start Here</div><h2 class="h2-sm">They Snaked It and It Clogged Again</h2><div class="prose"><p>A common story is a drain that clears with a cable and backs up again a few weeks later. Often the cable punched a hole through the blockage but left grease and scale clinging to the pipe wall. Each month the opening narrows until the line stops again.</p><p>That is the job hydro jetting is built for. It does not poke a hole. It scours the whole inside of the pipe.</p></div></div>
+
+<div class="midcta" data-body-dispatch-native="true"><div><h2>Same Clog Every Month?</h2><p>Call the 24/7 line and mention how often it returns.</p></div><a class="btn dark" href="tel:+15614488545">☎ Call Now</a></div>
+<section class="leadsmart-intake" id="leadsmart-intake-d2" aria-labelledby="leadsmart-intake-d2-title">
+<h2 id="leadsmart-intake-d2-title">Hydro jetting and drain descaling</h2>
+<p>Tell us what the line carries, whether it has been jetted before and whether recent inspection showed grease, roots or hard buildup. Water jetting can clear some deposits; an older pipe with scale may need a different method. Mention if the line serves a commercial kitchen or other shared space so access and work hours can be checked.</p>
+</section>
 <div class="blk"><div class="kick">Overview</div><h2 class="h2-sm">What Hydro Jetting Is</h2><div class="prose"><p>Hydro jetting uses a hose with a rotating nozzle that sprays water at very high pressure in all directions as it moves down the line. The spray cuts grease, flushes sediment, and shreds soft roots, and the water carries the debris out through a cleanout.</p><p>A jetting visit usually starts and ends with a camera. The first pass checks that the pipe is sound enough, and the last pass confirms the line is clean. Cleanout access in building drains is called for by the International Plumbing Code (IPC), which is the model behind the Florida Building Code, Plumbing.</p></div></div>
 <div class="blk"><div class="kick">Comparison</div><h2 class="h2-sm">Hydro Jetting or a Cable</h2><div class="compare">
 <div class="comp comp-a"><h3>Cable machine</h3><ul><li>Good for one clogged fixture</li><li>Breaks through a single blockage</li><li>Lower cost for simple jobs</li><li>Can leave grease film behind</li></ul></div>
 <div class="comp comp-b"><h3>Hydro jetting</h3><ul><li>Cleans the full width of the pipe</li><li>Removes grease, scale, and sediment</li><li>Suits repeat clogs and main lines</li><li>Needs a sound pipe, so a camera comes first</li></ul></div>
 </div></div>
 <div class="blk"><div class="kick">When It Fits</div><h2 class="h2-sm">Where Jetting Helps and Where It Does Not</h2><p class="table-intro">Jetting is powerful, which is why the pipe material and condition matter.</p><div class="table-wrap"><table><thead><tr><th scope="col">Situation</th><th scope="col">Jetting a good fit?</th><th scope="col">Why</th></tr></thead><tbody><tr><td>Grease buildup in a kitchen line</td><td>Yes</td><td>Water cuts the film that a cable leaves.</td></tr><tr><td>Repeat main-line backups</td><td>Yes</td><td>Scale and sediment narrow the pipe over time.</td></tr><tr><td>Soft roots entering a joint</td><td>Often</td><td>Jetting clears roots but the joint still needs repair.</td></tr><tr><td>Cracked or collapsed pipe</td><td>No</td><td>Pressure can worsen the damage. Repair comes first.</td></tr><tr><td>Very old, fragile cast iron</td><td>With caution</td><td>A camera check decides if it can take the pressure.</td></tr></tbody></table></div></div>
-<div class="midcta"><div><h2>Same Clog Every Month?</h2><p>Call the 24/7 line and mention how often it returns.</p></div><a class="btn dark" href="tel:+15614488545">☎ Call Now</a></div>
+
 <div class="blk"><div class="kick">Jupiter Conditions</div><h2 class="h2-sm">Why Jupiter Lines Clog Repeatedly</h2><div class="prose"><p>Fine roots from ficus hedges and shade trees work into small joint gaps and catch paper and grease. Restaurant and commercial kitchens add fats, oils, and grease that harden in the line. Older cast iron stacks build rough scale that traps debris.</p><p>The Loxahatchee River District treats wastewater for Jupiter, Tequesta, parts of Juno Beach, and parts of Jupiter Farms. Its rules make the property owner responsible for maintaining the private sewer on their property, so a lateral that keeps clogging is the owner's to fix. Jetting is one of the ways to keep it open.</p><p>Homes on septic tanks need a different plan. Jetting a line that leads to a full tank only moves the problem.</p></div></div>
 <div class="blk"><div class="kick">Process</div><h2 class="h2-sm">What a Jetting Visit Includes</h2><div class="steps steps-in"><div class="step"><div class="n">1</div><h3>Camera first</h3><p>A camera checks the pipe for cracks, sags, and roots before any pressure is used.</p></div><div class="step"><div class="n">2</div><h3>Access</h3><p>A cleanout is opened, or a fixture is removed if no cleanout exists.</p></div><div class="step"><div class="n">3</div><h3>Jet the line</h3><p>The nozzle is run through the line, working back and forth until the water runs clear.</p></div><div class="step"><div class="n">4</div><h3>Camera again</h3><p>A second pass confirms the pipe wall is clean and shows any damage.</p></div><div class="step"><div class="n">5</div><h3>Advise</h3><p>You get a maintenance schedule or a repair quote, with the price before more work.</p></div></div></div>
 <div class="blk"><div class="kick">Pricing</div><h2 class="h2-sm">What Affects Jetting Prices</h2>
